@@ -1,60 +1,181 @@
-<h1 align="center">Hello there👋, I'm Abhijeet Biswas</h1>
-<h3 align="center">Software Engineer</h3>
+# 👋 Hello World! I'm Abhijeet Biswas
+
+\<h3 align="center">
+&#x20; Java Backend Engineer | Full Stack Developer | Problem Solver
+\</h3>
+
+\<p align="center">   \<a href="[https://github.com/abhijeett55](https://github.com/abhijeett55)">     \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Scalable+Backend+Systems;Java+%7C+Spring+Boot+%7C+Microservices;Exploring+Distributed+Systems;Designing+Reliable+REST+APIs;Always+Learning+Something+New+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Building+Scalable+Backend+Systems;Java+%7C+Spring+Boot+%7C+Microservices;Exploring+Distributed+Systems;Designing+Reliable+REST+APIs;Always+Learning+Something+New+%F0%9F%9A%80)" alt="Typing SVG"/>   \</a> \</p>
+
+\<p align="center">   \<a href="[https://github.com/abhijeett55](https://github.com/abhijeett55)">     \<img src="[https://komarev.com/ghpvc/?username=abhijeett55&label=Profile%20Views&color=0e75b6&style=flat-square](https://komarev.com/ghpvc/?username=abhijeett55\&label=Profile%20Views\&color=0e75b6\&style=flat-square)" alt="Profile Views"/>   \</a>   \<img src="[https://img.shields.io/github/followers/abhijeett55?label=Followers&style=flat-square&color=blue](https://img.shields.io/github/followers/abhijeett55?label=Followers\&style=flat-square\&color=blue)" alt="GitHub Followers"/>   \<img src="[https://img.shields.io/github/stars/abhijeett55?affiliations=OWNER&style=flat-square&color=yellow](https://img.shields.io/github/stars/abhijeett55?affiliations=OWNER\&style=flat-square\&color=yellow)" alt="GitHub Stars"/> \</p>
 
 ---
 
-- 🌱 I’m Primarily Working on **Scalable Backend System and System Application**
+## 🚀 About Me
 
-- 💬 Ask me about **Data Structure and Algorithm**
+I'm a software engineer and **MCA 2026 graduate from VIT Bhopal**, passionate about designing and developing scalable backend applications and full-stack systems.
 
-- 📫 How to reach me **abhijeetavi25@gmail.com**
+My primary focus is Java backend engineering, Spring Boot, RESTful APIs, database architecture, and distributed systems.
 
----
+I enjoy working on engineering problems involving:
 
-## 👨‍💻 About Me
-I'm a software developer pursued **Master of Computer Application** at **VIT University**.
-Graduated in Bachelor of Computer Science from **Mumbai University**.
+- Designing scalable backend architectures and REST APIs.
+- Building secure applications using Spring Security, JWT and OAuth2.
+- Database modelling, query optimization and transaction management.
+- Developing asynchronous systems and real-time applications.
+- Exploring distributed systems, messaging and caching.
+- Solving Data Structures and Algorithms problems.
 
----
+I believe in learning by building real-world applications and understanding the engineering decisions behind them.
 
-## 📫 Connect with me
-<p align="left">
-<a href="https://www.linkedin.com/in/abhijeett55" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhijeett" height="30" width="40" /></a>
-<a href="https://instagram.com/abhijeett55" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abhijeett55" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/abhijeett55" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="abhijeett55" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/abhijeett55" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="abhijeett55" height="30" width="40" /></a>
-</p>
+**Currently interested in:** Backend Engineering, System Design, Distributed Systems, Microservices and AI-powered applications.
 
 ---
 
-## 🖥️ System Programming Stack
+## 💻 My Engineering Stack
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+### ☕ Backend Engineering
 
-### 💻 Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,hibernate,maven,python,nodejs](https://skillicons.dev/icons?i=java,spring,hibernate,maven,python,nodejs)" />
+\</p>
 
-### 📱 Mobile
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-### 🌐 Frontend
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### ⚙ DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHubActions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+
+
+\
+
+
+### 🗄️ Databases & Messaging
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka)" />
+\</p>
+
+### 🌐 Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,angular,typescript,javascript,html,css,bootstrap](https://skillicons.dev/icons?i=react,angular,typescript,javascript,html,css,bootstrap)" />
+\</p>
+
+### ⚙️ DevOps & Infrastructure
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,jenkins,githubactions,linux,git,github](https://skillicons.dev/icons?i=docker,jenkins,githubactions,linux,git,github)" />
+\</p>
+
+
+\
+
+
+### 🔬 Systems Programming & Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,rust](https://skillicons.dev/icons?i=c,cpp,rust)" />
+\</p>
+
+### 🧪 Testing & Development
+
+
+
+\
 
 
 ---
 
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=abhijeett55&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=abhijeett55&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=abhijeett55&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 🧠 Competitive Programming & DSA
+
+I enjoy solving algorithmic problems and continuously improving my problem-solving skills.
+
+\<p align="center">
+&#x20; \<a href="[https://leetcode.com/u/abhijeett55/](https://leetcode.com/u/abhijeett55/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-1626-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-1626-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://codeforces.com/profile/abhijeett55](https://codeforces.com/profile/abhijeett55)">
+&#x20;   \<img src="[https://img.shields.io/badge/Codeforces-1025-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1025-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://leetcode.com/u/abhijeett55/](https://leetcode.com/u/abhijeett55/)">
+&#x20;   \<img src="[https://leetcard.jacoblin.cool/abhijeett55?theme=dark&font=Fira%20Code&ext=contest](https://leetcard.jacoblin.cool/abhijeett55?theme=dark\&font=Fira%20Code\&ext=contest)" alt="LeetCode Stats"/>
+&#x20; \</a>
+\</p>
+
+**Topics I enjoy:**
+
+- Data Structures and Algorithms
+- Graph Theory
+- Dynamic Programming
+- Binary Search
+- Trees and Heaps
+- Greedy Algorithms
+- Object-Oriented Programming
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=abhijeett55&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=abhijeett55\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true)" alt="GitHub Stats"/>
+&#x20; \<img width="49%" src="[https://nirzak-streak-stats.vercel.app/?user=abhijeett55&theme=tokyonight&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=abhijeett55\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=abhijeett55&layout=compact&theme=tokyonight&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=abhijeett55\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=10)" alt="Most Used Languages"/>
+\</p>
+
+---
+
+## 🐍 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/abhijeett55/abhijeett55/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/abhijeett55/abhijeett55/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
+\</p>
+
+---
+
+## 🎓 Education
+
+**Master of Computer Applications (MCA)**
+
+Vellore Institute of Technology, Bhopal
+
+2024 – 2026 | CGPA: 8.18/10
+
+**Bachelor of Science in Computer Science**
+
+University of Mumbai
+
+2020 – 2023 | CGPA: 8.14/10
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, engineers and people working on interesting technology.
+
+\<p align="center">
+&#x20; \<a href="mailto\:abhijeetavi25\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/abhijeett55/](https://www.linkedin.com/in/abhijeett55/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/abhijeett55](https://github.com/abhijeett55)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.codechef.com/users/abhijeett55](https://www.codechef.com/users/abhijeett55)">
+&#x20;   \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://codeforces.com/profile/abhijeett55](https://codeforces.com/profile/abhijeett55)">
+&#x20;   \<img src="[https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/abhijeett55](https://instagram.com/abhijeett55)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">   \<i>"First, solve the problem. Then, write the code."\</i>   \<br/>\<br/>   ⭐ Thanks for visiting my profile! \</p>
