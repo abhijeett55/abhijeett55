@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-I'm a software engineer and **MCA 2026 graduate from VIT**, passionate about designing and developing scalable backend applications and full-stack systems.
+I'm a software engineer and **MCA 2026 graduate**, passionate about designing and developing scalable backend applications and full-stack systems.
 
 
 ---
