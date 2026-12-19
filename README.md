@@ -89,8 +89,6 @@ I enjoy solving algorithmic problems and continuously improving my problem-solvi
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/abhijeett55?theme=dark&font=Fira%20Code&ext=contest)
 
-<!-- ### 🏆 Codeforces Statistics -->
-
 <!-- <p align="center"> -->
   <a href="https://codeforces.com/profile/abhijeett55">
     <img src="https://codeforces-readme-stats.vercel.app/api/card?username=abhijeett55" alt="Codeforces Statistics" />
