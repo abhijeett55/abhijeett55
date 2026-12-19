@@ -1,4 +1,4 @@
-# 👋 Hello World! I'm Abhijeet Biswas
+# 👋 Hey Crawler! I'm Abhijeet Biswas
 
 ### ☕ Java Backend Engineer | Full Stack Developer | Problem Solver
 
@@ -12,22 +12,8 @@
 
 ## 🚀 About Me
 
-I'm a software engineer and **MCA 2026 graduate from VIT Bhopal**, passionate about designing and developing scalable backend applications and full-stack systems.
+I'm a software engineer and **MCA 2026 graduate from VIT**, passionate about designing and developing scalable backend applications and full-stack systems.
 
-My primary focus is Java backend engineering, Spring Boot, RESTful APIs, database architecture, and distributed systems.
-
-I enjoy working on engineering problems involving:
-
-- Designing scalable backend architectures and REST APIs.
-- Building secure applications using Spring Security, JWT and OAuth2.
-- Database modelling, query optimization and transaction management.
-- Developing asynchronous systems and real-time applications.
-- Exploring distributed systems, messaging and caching.
-- Solving Data Structures and Algorithms problems.
-
-I believe in learning by building real-world applications and understanding the engineering decisions behind them.
-
-**Currently interested in:** Backend Engineering, System Design, Distributed Systems, Microservices and AI-powered applications.
 
 ---
 
@@ -94,7 +80,7 @@ I believe in learning by building real-world applications and understanding the 
 
 ---
 
-## 🧠 Competitive Programming & DSA
+## 🧠 Competitive Programming
 
 I enjoy solving algorithmic problems and continuously improving my problem-solving skills.
 
@@ -103,25 +89,26 @@ I enjoy solving algorithmic problems and continuously improving my problem-solvi
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/abhijeett55?theme=dark&font=Fira%20Code&ext=contest)
 
-**Topics I enjoy:**
+### 🏆 Codeforces Statistics
 
-- Data Structures and Algorithms
-- Graph Theory
-- Dynamic Programming
-- Binary Search
-- Trees and Heaps
-- Greedy Algorithms
-- Object-Oriented Programming
+<p align="center">
+  <a href="https://codeforces.com/profile/abhijeett55">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=abhijeett55" alt="Codeforces Statistics" />
+  </a>
+</p>
 
 ---
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abhijeett55&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhijeett55&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub Statistics" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=abhijeett55&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=abhijeett55&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhijeett55&layout=compact&theme=tokyonight&hide_border=true&langs_count=10)
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhijeett55&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Most Used Languages" />
+</p>
 
 ---
 
@@ -135,15 +122,11 @@ I enjoy solving algorithmic problems and continuously improving my problem-solvi
 
 **Master of Computer Applications (MCA)**
 
-Vellore Institute of Technology, Bhopal
-
-2024 – 2026 | CGPA: 8.18/10
+Vellore Institute of Technology | 2024 – 2026
 
 **Bachelor of Science in Computer Science**
 
-University of Mumbai
-
-2020 – 2023 | CGPA: 8.14/10
+University of Mumbai | 2020 – 2023
 
 ---
 
@@ -154,7 +137,7 @@ I'm always interested in connecting with developers, engineers and people workin
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhijeetavi25@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhijeett55/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhijeett55)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/abhijeett55)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1626-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/abhijeett55/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/abhijeett55)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/abhijeett55)
 
