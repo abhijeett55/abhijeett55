@@ -1,8 +1,8 @@
 # 👋 Hello World! I'm Abhijeet Biswas
 
-### Java Backend Engineer | Full Stack Developer | Problem Solver
+### ☕ Java Backend Engineer | Full Stack Developer | Problem Solver
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Scalable+Backend+Systems;Java+%7C+Spring+Boot+%7C+Microservices;Exploring+Distributed+Systems;Designing+Reliable+REST+APIs;Always+Learning+Something+New)](https://github.com/abhijeett55)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Scalable+Backend+Systems;Java+%7C+Spring+Boot+%7C+Microservices;Exploring+Distributed+Systems;Designing+Reliable+REST+APIs;Always+Learning+Something+New+%F0%9F%9A%80)](https://github.com/abhijeett55)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=abhijeett55&label=Profile%20Views&color=0e75b6&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/abhijeett55?label=Followers&style=flat-square&color=blue)
@@ -36,11 +36,11 @@ I believe in learning by building real-world applications and understanding the 
 ### ☕ Backend Engineering
 
 ![Java](https://skillicons.dev/icons?i=java)
-![Spring](https://skillicons.dev/icons?i=spring)
+![Spring Boot](https://skillicons.dev/icons?i=spring)
 ![Hibernate](https://skillicons.dev/icons?i=hibernate)
 ![Maven](https://skillicons.dev/icons?i=maven)
 ![Python](https://skillicons.dev/icons?i=python)
-![NodeJS](https://skillicons.dev/icons?i=nodejs)
+![Node.js](https://skillicons.dev/icons?i=nodejs)
 
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
@@ -63,8 +63,8 @@ I believe in learning by building real-world applications and understanding the 
 ![Angular](https://skillicons.dev/icons?i=angular)
 ![TypeScript](https://skillicons.dev/icons?i=typescript)
 ![JavaScript](https://skillicons.dev/icons?i=javascript)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
+![HTML5](https://skillicons.dev/icons?i=html)
+![CSS3](https://skillicons.dev/icons?i=css)
 ![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
 
 ### ⚙️ DevOps & Infrastructure
@@ -78,7 +78,6 @@ I believe in learning by building real-world applications and understanding the 
 
 ![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
 ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
 ### 🔬 Systems Programming & Languages
 
@@ -161,10 +160,8 @@ I'm always interested in connecting with developers, engineers and people workin
 
 ---
 
-<p align="center">
+### 💭 Developer Philosophy
 
-**"First, solve the problem. Then, write the code."**
+> "First, solve the problem. Then, write the code."
 
-⭐ Thanks for visiting my profile!
-
-</p>
+⭐ Thanks for visiting my profile! Let's build something meaningful together.
